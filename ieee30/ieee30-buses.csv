@@ -1,0 +1,31 @@
+bus,name,base_kv,type,load_mw,load_mvar,shunt_mvar_at_1pu
+1,Glen Lyn 132,132,slack,0,0,0
+2,Claytor  132,132,generator,21.7,12.7,0
+3,Kumis    132,132,load,2.4,1.2,0
+4,Hancock  132,132,load,7.6,1.6,0
+5,Fieldale 132,132,condenser,94.2,19,0
+6,Roanoke  132,132,load,0,0,0
+7,Blaine   132,132,load,22.8,10.9,0
+8,Reusens  132,132,condenser,30,30,0
+9,Roanoke  1.0,1,load,0,0,0
+10,Roanoke   33,33,load,5.8,2,19
+11,Roanoke   11,11,condenser,0,0,0
+12,Hancock   33,33,load,11.2,7.5,0
+13,Hancock   11,11,condenser,0,0,0
+14,Bus 14    33,33,load,6.2,1.6,0
+15,Bus 15    33,33,load,8.2,2.5,0
+16,Bus 16    33,33,load,3.5,1.8,0
+17,Bus 17    33,33,load,9,5.8,0
+18,Bus 18    33,33,load,3.2,0.9,0
+19,Bus 19    33,33,load,9.5,3.4,0
+20,Bus 20    33,33,load,2.2,0.7,0
+21,Bus 21    33,33,load,17.5,11.2,0
+22,Bus 22    33,33,load,0,0,0
+23,Bus 23    33,33,load,3.2,1.6,0
+24,Bus 24    33,33,load,8.7,6.7,4.3
+25,Bus 25    33,33,load,0,0,0
+26,Bus 26    33,33,load,3.5,2.3,0
+27,Cloverdle 33,33,load,0,0,0
+28,Cloverdle132,132,load,0,0,0
+29,Bus 29    33,33,load,2.4,0.9,0
+30,Bus 30    33,33,load,10.6,1.9,0

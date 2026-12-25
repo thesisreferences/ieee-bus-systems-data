@@ -1,0 +1,10 @@
+bus,type,load_mw,load_mvar,shunt_mvar_at_1pu
+1,slack,0,0,0
+2,generator,0,0,0
+3,generator,0,0,0
+4,load,0,0,0
+5,load,90,30,0
+6,load,0,0,0
+7,load,100,35,0
+8,load,0,0,0
+9,load,125,50,0

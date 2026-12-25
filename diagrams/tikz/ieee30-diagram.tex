@@ -1,0 +1,199 @@
+% IEEE 30-bus system
+% From https://thesisreferences.com/blog/ieee-30-bus-system-data , drawn from the data there. Free to use and change, in papers and theses too.
+% 7.02 in wide: both columns (figure*) of an IEEE paper. In your paper, keep the two \usepackage lines, the \tikzset and the tikzpicture.
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{newtxtext}   % Times, like the text of an IEEE paper; leave it out to use your own font
+\tikzset{
+  line/.style={line width=0.8pt},
+  bar/.style={line width=3pt},
+  open/.style={line width=0.9pt, dash pattern=on 4pt off 2.6pt},   % open tie lines
+  bus/.style={circle, draw, fill=white, line width=0.8pt, inner sep=0pt, minimum size=10pt, font=\fontsize{8}{9.6}\selectfont},
+  machine/.style={circle, draw, fill=white, line width=0.9pt, inner sep=0pt, minimum size=12.6pt, font=\fontsize{9.5}{11.4}\selectfont},
+  ring/.style={line width=0.9pt},
+  load/.style={line width=0.9pt, -latex},
+  word/.style={inner sep=0pt}}
+\begin{document}
+\begin{tikzpicture}[x=1pt, y=-1pt]
+  \draw[line] (23,239.7) -- (23,262.9) -- (107.2,262.9) -- (107.2,281.8);  % line 1-2
+  \draw[line] (44.1,239.7) -- (44.1,197.7);  % line 1-3
+  \draw[line] (63,197.7) -- (63,211.3) -- (103,211.3) -- (103,197.7);  % line 3-4
+  \draw[line] (128.2,281.8) -- (128.2,197.7);  % line 2-4
+  \draw[line] (147.2,281.8) -- (147.2,239.7) -- (210.3,239.7) -- (210.3,214.5);  % line 2-6
+  \draw[line] (157.7,281.8) -- (157.7,267.1) -- (220.8,267.1) -- (220.8,294.4);  % line 2-5
+  \draw[line] (153.5,197.7) -- (153.5,187.1) -- (206.1,187.1) -- (206.1,214.5);  % line 4-6
+  \draw[line] (246.1,294.4) -- (246.1,281.8) -- (283.9,281.8) -- (283.9,269.2);  % line 5-7
+  \draw[line] (296.6,214.5) -- (296.6,269.2);  % line 6-7
+  \draw[line] (330.2,214.5) -- (330.2,239.7) -- (376.5,239.7) -- (376.5,256.6);  % line 6-8
+  \draw[line] (340.7,214.5) -- (340.7,227.1) -- (397.6,227.1) -- (397.6,201.9);  % line 6-28
+  \draw[line] (403.9,256.6) -- (403.9,239.7) -- (422.8,239.7) -- (422.8,201.9);  % line 8-28
+  \draw[line] (81.9,134.5) -- (81.9,109.3) -- (48.3,109.3) -- (48.3,84);  % line 12-14
+  \draw[line] (107.2,134.5) -- (107.2,58.8);  % line 12-15
+  \draw[line] (157.7,134.5) -- (157.7,100.9);  % line 12-16
+  \draw[line] (56.7,84) -- (56.7,71.4) -- (86.1,71.4) -- (86.1,58.8);  % line 14-15
+  \draw[line] (149.3,100.9) -- (149.3,87.2) -- (197.7,87.2) -- (197.7,100.9);  % line 16-17
+  \draw[line] (128.2,58.8) -- (128.2,46.2) -- (166.1,46.2) -- (166.1,33.5);  % line 15-18
+  \draw[line] (176.6,33.5) -- (176.6,20.9) -- (212.4,20.9) -- (212.4,33.5);  % line 18-19
+  \draw[line] (222.9,33.5) -- (222.9,54.6) -- (244,54.6) -- (244,71.4);  % line 19-20
+  \draw[line] (252.4,130.3) -- (252.4,71.4);  % line 10-20
+  \draw[line] (208.2,130.3) -- (208.2,100.9);  % line 10-17
+  \draw[line] (288.1,130.3) -- (288.1,96.7);  % line 10-21
+  \draw[line] (323.9,130.3) -- (323.9,96.7);  % line 10-22
+  \draw[line] (294.5,96.7) -- (294.5,84) -- (319.7,84) -- (319.7,96.7);  % line 21-22
+  \draw[line] (96.7,58.8) -- (96.7,2) -- (258.7,2) -- (258.7,16.7);  % line 15-23
+  \draw[line] (338.6,96.7) -- (338.6,63);  % line 22-24
+  \draw[line] (273.4,16.7) -- (273.4,37.7) -- (347.1,37.7) -- (347.1,63);  % line 23-24
+  \draw[line] (395.5,63) -- (395.5,105.1);  % line 24-25
+  \draw[line] (427,105.1) -- (448.1,105.1);  % line 25-26
+  \draw[line] (410.2,105.1) -- (410.2,151.4);  % line 25-27
+  \draw[line] (443.8,151.4) -- (443.8,136.6) -- (469.1,136.6);  % line 27-29
+  \draw[line] (448.1,151.4) -- (448.1,178.7) -- (467,178.7);  % line 27-30
+  \draw[line] (481.7,136.6) -- (481.7,178.7);  % line 29-30
+  \draw[line] (241.8,214.5) -- (241.8,172.4);  % line 6-9
+  \draw[line] (283.9,214.5) -- (283.9,130.3);  % line 6-10
+  \draw[line] (195.6,172.4) -- (233.4,172.4);  % line 9-11
+  \draw[line] (254.5,172.4) -- (254.5,130.3);  % line 9-10
+  \draw[line] (136.6,197.7) -- (136.6,134.5);  % line 4-12
+  \draw[line] (42,134.5) -- (73.5,134.5);  % line 12-13
+  \draw[line] (431.2,201.9) -- (431.2,151.4);  % line 27-28
+  \draw[line] (29.3,239.7) -- (29.3,221.9);
+  \draw[line] (117.7,281.8) -- (117.7,300.8);
+  \draw[line] (233.4,294.4) -- (233.4,313.4);
+  \draw[line] (395.5,256.6) -- (395.5,275.5);
+  \draw[line] (174.5,172.4) -- (162.9,172.4);
+  \draw[line] (20.9,134.5) -- (8.3,134.5);
+  \draw[ring, fill=white] (241.8,196.2) circle (4.2pt);
+  \draw[ring, fill=white] (241.8,190.7) circle (4.2pt);
+  \draw[ring, fill=white] (283.9,175.1) circle (4.2pt);
+  \draw[ring, fill=white] (283.9,169.7) circle (4.2pt);
+  \draw[ring, fill=white] (211.8,172.4) circle (4.2pt);
+  \draw[ring, fill=white] (217.2,172.4) circle (4.2pt);
+  \draw[ring, fill=white] (254.5,153) circle (4.2pt);
+  \draw[ring, fill=white] (254.5,147.6) circle (4.2pt);
+  \draw[ring, fill=white] (136.6,166.7) circle (4.2pt);
+  \draw[ring, fill=white] (136.6,161.3) circle (4.2pt);
+  \draw[ring, fill=white] (55,134.5) circle (4.2pt);
+  \draw[ring, fill=white] (60.5,134.5) circle (4.2pt);
+  \draw[ring, fill=white] (431.2,179.3) circle (4.2pt);
+  \draw[ring, fill=white] (431.2,173.9) circle (4.2pt);
+  \draw[load] (138.7,281.8) -- (138.7,294.9);  % load at bus 2
+  \draw[load] (35.6,197.7) -- (35.6,184.6);  % load at bus 3
+  \draw[load] (115.6,197.7) -- (115.6,210.7);  % load at bus 4
+  \draw[load] (246.1,294.4) -- (246.1,307.5);  % load at bus 5
+  \draw[load] (294.5,269.2) -- (294.5,282.2);  % load at bus 7
+  \draw[load] (376.5,256.6) -- (376.5,269.6);  % load at bus 8
+  \draw[load] (227.1,130.3) -- (227.1,143.4);  % load at bus 10
+  \draw[load] (94.6,134.5) -- (94.6,147.6);  % load at bus 12
+  \draw[load] (39.8,84) -- (39.8,97.1);  % load at bus 14
+  \draw[load] (119.8,58.8) -- (119.8,71.8);  % load at bus 15
+  \draw[load] (145.1,100.9) -- (145.1,113.9);  % load at bus 16
+  \draw[load] (195.6,100.9) -- (195.6,113.9);  % load at bus 17
+  \draw[load] (178.7,33.5) -- (178.7,46.6);  % load at bus 18
+  \draw[load] (210.3,33.5) -- (210.3,46.6);  % load at bus 19
+  \draw[load] (260.8,71.4) -- (260.8,58.4);  % load at bus 20
+  \draw[load] (296.6,96.7) -- (296.6,109.7);  % load at bus 21
+  \draw[load] (271.3,16.7) -- (271.3,3.6);  % load at bus 23
+  \draw[load] (378.6,63) -- (378.6,49.9);  % load at bus 24
+  \draw[load] (460.7,105.1) -- (460.7,92);  % load at bus 26
+  \draw[load] (477.5,136.6) -- (477.5,123.6);  % load at bus 29
+  \draw[load] (477.5,178.7) -- (477.5,191.8);  % load at bus 30
+  \draw[line] (334.4,130.3) -- (334.4,136.6);
+  \draw[line] (330.9,136.6) -- (338,136.6);
+  \draw[line] (330.9,138.7) -- (338,138.7);
+  \draw[line] (334.4,138.7) -- (334.4,143.4);
+  \draw[line] (331.1,143.4) -- (337.8,143.4);
+  \draw[line] (332.3,144.8) -- (336.5,144.8);
+  \draw[line] (333.6,146.3) -- (335.3,146.3);
+  \draw[line] (366,63) -- (366,69.3);
+  \draw[line] (362.4,69.3) -- (369.6,69.3);
+  \draw[line] (362.4,71.4) -- (369.6,71.4);
+  \draw[line] (366,71.4) -- (366,76);
+  \draw[line] (362.6,76) -- (369.4,76);
+  \draw[line] (363.9,77.5) -- (368.1,77.5);
+  \draw[line] (365.2,79) -- (366.8,79);
+  \draw[ring] (241.8,196.2) circle (4.2pt);
+  \draw[ring] (241.8,190.7) circle (4.2pt);
+  \draw[ring] (283.9,175.1) circle (4.2pt);
+  \draw[ring] (283.9,169.7) circle (4.2pt);
+  \draw[ring] (211.8,172.4) circle (4.2pt);
+  \draw[ring] (217.2,172.4) circle (4.2pt);
+  \draw[ring] (254.5,153) circle (4.2pt);
+  \draw[ring] (254.5,147.6) circle (4.2pt);
+  \draw[ring] (136.6,166.7) circle (4.2pt);
+  \draw[ring] (136.6,161.3) circle (4.2pt);
+  \draw[ring] (55,134.5) circle (4.2pt);
+  \draw[ring] (60.5,134.5) circle (4.2pt);
+  \draw[ring] (431.2,179.3) circle (4.2pt);
+  \draw[ring] (431.2,173.9) circle (4.2pt);
+  \draw[bar] (14.6,239.7) -- (56.7,239.7);  % bus 1
+  \draw[bar] (98.8,281.8) -- (166.1,281.8);  % bus 2
+  \draw[bar] (27.2,197.7) -- (69.3,197.7);  % bus 3
+  \draw[bar] (94.6,197.7) -- (161.9,197.7);  % bus 4
+  \draw[bar] (212.4,294.4) -- (254.5,294.4);  % bus 5
+  \draw[bar] (199.8,214.5) -- (347.1,214.5);  % bus 6
+  \draw[bar] (273.4,269.2) -- (309.2,269.2);  % bus 7
+  \draw[bar] (368.1,256.6) -- (410.2,256.6);  % bus 8
+  \draw[bar] (233.4,172.4) -- (267.1,172.4);  % bus 9
+  \draw[bar] (174.5,172.4) -- (195.6,172.4);  % bus 11
+  \draw[bar] (73.5,134.5) -- (174.5,134.5);  % bus 12
+  \draw[bar] (20.9,134.5) -- (42,134.5);  % bus 13
+  \draw[bar] (199.8,130.3) -- (342.8,130.3);  % bus 10
+  \draw[bar] (389.1,201.9) -- (452.3,201.9);  % bus 28
+  \draw[bar] (393.3,151.4) -- (452.3,151.4);  % bus 27
+  \draw[bar] (33.5,84) -- (65.1,84);  % bus 14
+  \draw[bar] (77.7,58.8) -- (136.6,58.8);  % bus 15
+  \draw[bar] (138.7,100.9) -- (166.1,100.9);  % bus 16
+  \draw[bar] (187.1,100.9) -- (216.6,100.9);  % bus 17
+  \draw[bar] (157.7,33.5) -- (187.1,33.5);  % bus 18
+  \draw[bar] (204,33.5) -- (231.3,33.5);  % bus 19
+  \draw[bar] (237.6,71.4) -- (267.1,71.4);  % bus 20
+  \draw[bar] (277.6,96.7) -- (302.9,96.7);  % bus 21
+  \draw[bar] (313.4,96.7) -- (347.1,96.7);  % bus 22
+  \draw[bar] (250.3,16.7) -- (281.8,16.7);  % bus 23
+  \draw[bar] (330.2,63) -- (401.8,63);  % bus 24
+  \draw[bar] (389.1,105.1) -- (427,105.1);  % bus 25
+  \draw[bar] (448.1,105.1) -- (473.3,105.1);  % bus 26
+  \draw[bar] (469.1,136.6) -- (490.1,136.6);  % bus 29
+  \draw[bar] (467,178.7) -- (490.1,178.7);  % bus 30
+  \node[word, anchor=east, font=\fontsize{8.4}{10}\selectfont\bfseries, align=center] at (233,193.4) {0.978};
+  \node[word, anchor=west, font=\fontsize{8.4}{10}\selectfont\bfseries, align=center] at (292.8,172.4) {0.969};
+  \node[word, anchor=east, font=\fontsize{8.4}{10}\selectfont\bfseries, align=center] at (127.8,164) {0.932};
+  \node[word, anchor=east, font=\fontsize{8.4}{10}\selectfont\bfseries, align=center] at (422.4,176.6) {0.968};
+  \node[machine] at (29.3,221.9) {G};  % generator
+  \node[machine] at (117.7,300.8) {G};  % generator
+  \node[machine] at (233.4,313.4) {C};  % synchronous condenser
+  \node[machine] at (395.5,275.5) {C};  % synchronous condenser
+  \node[machine] at (162.9,172.4) {C};  % synchronous condenser
+  \node[machine] at (8.3,134.5) {C};  % synchronous condenser
+  \node[word, anchor=east, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (11.2,239.7) {1};
+  \node[word, anchor=east, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (95.4,281.8) {2};
+  \node[word, anchor=east, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (23.9,197.7) {3};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (165.3,197.7) {4};
+  \node[word, anchor=east, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (209,294.4) {5};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (350.4,214.5) {6};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (312.5,269.2) {7};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (413.5,256.6) {8};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (270.5,172.4) {9};
+  \node[word, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (185,163.6) {11};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (177.9,134.5) {12};
+  \node[word, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (31.4,125.7) {13};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (346.2,130.3) {10};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (455.6,201.9) {28};
+  \node[word, anchor=east, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (390,151.4) {27};
+  \node[word, anchor=east, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (30.2,84) {14};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (140,58.8) {15};
+  \node[word, anchor=east, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (135.4,100.9) {16};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (220,100.9) {17};
+  \node[word, anchor=east, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (154.3,33.5) {18};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (234.7,33.5) {19};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (270.5,71.4) {20};
+  \node[word, anchor=east, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (274.3,96.7) {21};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (350.4,96.7) {22};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (285.2,16.7) {23};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (405.1,63) {24};
+  \node[word, anchor=east, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (385.8,105.1) {25};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (476.7,105.1) {26};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (493.5,136.6) {29};
+  \node[word, anchor=west, font=\fontsize{10.2}{12.2}\selectfont\bfseries, align=center] at (493.5,178.7) {30};
+\end{tikzpicture}
+\end{document}
+% A caption you can start from: Single-line diagram of the IEEE 30-bus system. G: generator, C: synchronous condenser, arrows: loads, two rings: transformers with their taps.

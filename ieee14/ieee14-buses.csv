@@ -1,0 +1,15 @@
+bus,type,load_mw,load_mvar,shunt_mvar_at_1pu
+1,slack,0,0,0
+2,generator,21.7,12.7,0
+3,condenser,94.2,19,0
+4,load,47.8,-3.9,0
+5,load,7.6,1.6,0
+6,condenser,11.2,7.5,0
+7,load,0,0,0
+8,condenser,0,0,0
+9,load,29.5,16.6,19
+10,load,9,5.8,0
+11,load,3.5,1.8,0
+12,load,6.1,1.6,0
+13,load,13.5,5.8,0
+14,load,14.9,5,0

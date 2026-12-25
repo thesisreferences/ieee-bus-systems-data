@@ -1,0 +1,34 @@
+kind,system,buses,closed_branches,kv,load_mw,load_mvar,losses_mw,lowest_voltage_pu,at_bus,source,source_link,matpower_file
+transmission,4 bus,4,4,,500,309.86,4.80908,0.969,3,"Grainger and Stevenson, textbook, 1994",,case4gs
+transmission,5 bus (PJM),5,6,,1000,328.69,5.02718,0.98926,2,"Li and Bo, 2010",https://doi.org/10.1109/PES.2010.5589973,case5
+transmission,6 bus,6,11,,210,210,7.8755,0.98544,5,"Wood and Wollenberg, textbook, 1996",,case6ww
+transmission,9 bus (WSCC),9,9,,315,115,4.64102,0.99563,9,"Anderson and Fouad, textbook",,case9
+transmission,14 bus,14,20,,259,73.5,13.3933,1.01,3,UW archive,https://labs.ece.uw.edu/pstca/pf14/pg_tca14bus.htm,case14
+transmission,"24 bus, Reliability Test System",24,38,,2850,580,51.2464,0.97786,24,"IEEE task force, 1979",https://doi.org/10.1109/TPAS.1979.319398,case24_ieee_rts
+transmission,"30 bus, archive",30,41,,283.4,126.2,17.5569,0.99223,30,UW archive,https://labs.ece.uw.edu/pstca/pf30/pg_tca30bus.htm,case_ieee30
+transmission,"30 bus, MATPOWER's own",30,41,,189.2,107.2,2.4438,0.96062,8,"after Alsac and Stott, 1974",https://doi.org/10.1109/TPAS.1974.293972,case30
+transmission,39 bus (New England),39,46,,6254.23,1387.1,43.6411,0.982,31,"Athay et al., 1979",https://doi.org/10.1109/TPAS.1979.319407,case39
+transmission,57 bus,57,80,,1250.8,336.4,27.8638,0.93593,31,UW archive,https://labs.ece.uw.edu/pstca/pf57/pg_tca57bus.htm,case57
+transmission,118 bus,118,186,,4242,1438,132.863,0.943,76,UW archive,https://labs.ece.uw.edu/pstca/pf118/pg_tca118bus.htm,case118
+transmission,300 bus,300,411,,23525.8,7787.97,408.316,0.9288,9033,UW archive,https://labs.ece.uw.edu/pstca/pf300/pg_tca300bus.htm,case300
+distribution,10 bus,10,9,23.0,12.368,4.186,0.783778,0.8375,10,"Baghzouz and Ertem, 1990",,case10ba
+distribution,12 bus,12,11,11.0,0.435,0.405,0.020714,0.94335,12,"Das et al., 1994",https://doi.org/10.1049/ip-gtd:19949966,case12da
+distribution,15 bus,15,14,11.0,1.2264,1.25118,0.061794,0.94452,13,"Das et al., 1995",https://doi.org/10.1016/0142-0615(95)00050-0,case15da
+distribution,"16 bus, feeders joined",15,14,12.66,28.7,5.9,0.5114,0.96927,11,"Civanlar et al., 1988",https://doi.org/10.1109/61.193906,case16am
+distribution,17 bus,17,16,23.0,13.88,5.64,0.950677,0.88483,11,"Mendoza et al., 2007",,case17me
+distribution,18 bus,18,17,12.5,11.6,7.59,0.260188,1.02677,8,"Grady et al., 1992",https://doi.org/10.1109/61.141855,case18
+distribution,22 bus,22,21,11.0,0.66231,0.6574,0.017743,0.97288,22,"Raju et al., 2012",https://doi.org/10.1016/j.ijepes.2012.03.006,case22
+distribution,28 bus,28,27,11.0,0.76104,0.77642,0.068819,0.91247,26,"Das et al., 1994",https://doi.org/10.1049/ip-gtd:19949966,case28da
+distribution,33 bus,33,32,12.66,3.715,2.3,0.202677,0.91309,18,"Baran and Wu, 1989",https://doi.org/10.1109/61.25627,case33bw
+distribution,34 bus,34,33,11.0,4.6365,2.8735,0.221724,0.94169,27,"Salama and Chikhani, 1993",https://doi.org/10.1109/61.252679,case34sa
+distribution,38 bus,38,37,12.66,3.715,2.3,0.202677,0.91309,18,"Singh et al., 2007",https://doi.org/10.1109/TPWRS.2007.907582,case38si
+distribution,"51 bus, at 11 kV",51,50,11.0,2.463,1.569,0.129556,0.90811,16,"Gampa and Das, 2015",https://doi.org/10.1016/j.ijepes.2014.10.047,case51ga
+distribution,"51 bus, at 22 kV",51,50,22.0,1.92405,1.06036,0.034292,0.96921,19,"Hengsritawat et al., 2012",https://doi.org/10.1016/j.ijepes.2012.01.002,case51he
+distribution,69 bus,69,68,12.66,3.8021,2.6947,0.224992,0.90919,65,"Baran and Wu, 1989",https://doi.org/10.1109/61.19265,case69
+distribution,"70 bus, two substations",70,68,11.0,5.3854,3.6876,0.341427,0.88389,67,"Das, 2006",https://doi.org/10.1016/j.ijepes.2005.08.018,case70da
+distribution,74 bus,74,73,11.0,6.617,4.447,0.145136,0.95373,57,"Myint and Naing, 2015",,case74ds
+distribution,85 bus,85,84,11.0,2.51428,2.56508,0.299307,0.87389,54,"Das et al., 1995",https://doi.org/10.1016/0142-0615(95)00050-0,case85
+distribution,94 bus,94,93,15.0,4.797,2.3239,0.362858,0.84848,92,"Pires et al., 2012",https://doi.org/10.1016/j.ijepes.2012.05.024,case94pi
+distribution,118 bus,118,117,11.0,22.7097,17.0411,1.29809,0.8688,77,"Zhang et al., 2007",https://doi.org/10.1016/j.epsr.2006.06.005,case118zh
+distribution,136 bus,136,135,13.8,18.3138,7.93257,0.320364,0.93065,117,"Mantovani et al., 2000",,case136ma
+distribution,141 bus,141,140,12.47,11.9446,7.40261,0.632696,0.92786,87,"Khodr et al., 2008",https://doi.org/10.1016/j.epsr.2007.10.002,case141

@@ -1,0 +1,127 @@
+% IEEE 33-bus feeder
+% From https://thesisreferences.com/blog/ieee-33-bus-system-data , drawn from the data there. Free to use and change, in papers and theses too.
+% 3.36 in wide: one column of an IEEE paper. In your paper, keep the two \usepackage lines, the \tikzset and the tikzpicture.
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{newtxtext}   % Times, like the text of an IEEE paper; leave it out to use your own font
+\tikzset{
+  line/.style={line width=0.8pt},
+  bar/.style={line width=3pt},
+  open/.style={line width=0.9pt, dash pattern=on 4pt off 2.6pt},   % open tie lines
+  bus/.style={circle, draw, fill=white, line width=0.8pt, inner sep=0pt, minimum size=10pt, font=\fontsize{8}{9.6}\selectfont},
+  machine/.style={circle, draw, fill=white, line width=0.9pt, inner sep=0pt, minimum size=12pt, font=\fontsize{8}{9.6}\selectfont},
+  ring/.style={line width=0.9pt},
+  load/.style={line width=0.9pt, -latex},
+  word/.style={inner sep=0pt}}
+\begin{document}
+\begin{tikzpicture}[x=1pt, y=-1pt]
+  \draw[line] (4,52.3) -- (17.7,52.3);
+  \draw[line] (17.7,52.3) -- (31.4,52.3);
+  \draw[line] (31.4,52.3) -- (45.1,52.3);
+  \draw[line] (45.1,52.3) -- (58.8,52.3);
+  \draw[line] (58.8,52.3) -- (72.5,52.3);
+  \draw[line] (72.5,52.3) -- (86.2,52.3);
+  \draw[line] (86.2,52.3) -- (99.9,52.3);
+  \draw[line] (99.9,52.3) -- (113.6,52.3);
+  \draw[line] (113.6,52.3) -- (127.3,52.3);
+  \draw[line] (127.3,52.3) -- (141,52.3);
+  \draw[line] (141,52.3) -- (154.7,52.3);
+  \draw[line] (154.7,52.3) -- (168.4,52.3);
+  \draw[line] (168.4,52.3) -- (182.1,52.3);
+  \draw[line] (182.1,52.3) -- (195.8,52.3);
+  \draw[line] (195.8,52.3) -- (209.5,52.3);
+  \draw[line] (209.5,52.3) -- (223.2,52.3);
+  \draw[line] (223.2,52.3) -- (236.9,52.3);
+  \draw[line] (17.7,52.3) -- (17.7,22.1);
+  \draw[line] (17.7,22.1) -- (31.4,22.1);
+  \draw[line] (31.4,22.1) -- (45.1,22.1);
+  \draw[line] (45.1,22.1) -- (58.8,22.1);
+  \draw[line] (31.4,52.3) -- (31.4,82.5);
+  \draw[line] (31.4,82.5) -- (45.1,82.5);
+  \draw[line] (45.1,82.5) -- (58.8,82.5);
+  \draw[line] (72.5,52.3) -- (72.5,82.5) -- (86.2,82.5);
+  \draw[line] (86.2,82.5) -- (99.9,82.5);
+  \draw[line] (99.9,82.5) -- (113.6,82.5);
+  \draw[line] (113.6,82.5) -- (127.3,82.5);
+  \draw[line] (127.3,82.5) -- (141,82.5);
+  \draw[line] (141,82.5) -- (154.7,82.5);
+  \draw[line] (154.7,82.5) -- (168.4,82.5);
+  \draw[line] (168.4,82.5) -- (182.1,82.5);
+  \draw[open] (45.1,22.1) -- (45.1,1.9) -- (99.9,1.9) -- (99.9,52.3);
+  \draw[open] (113.6,52.3) -- (113.6,67.4) -- (195.8,67.4) -- (195.8,52.3);
+  \draw[open] (154.7,52.3) -- (154.7,22.1) -- (58.8,22.1);
+  \draw[open] (236.9,52.3) -- (236.9,82.5) -- (182.1,82.5);
+  \draw[open] (58.8,82.5) -- (58.8,100.7) -- (127.3,100.7) -- (127.3,82.5);
+  \filldraw[ring] (17.7,52.3) circle (1.3pt);
+  \filldraw[ring] (31.4,52.3) circle (1.3pt);
+  \filldraw[ring] (45.1,52.3) circle (1.3pt);
+  \filldraw[ring] (58.8,52.3) circle (1.3pt);
+  \filldraw[ring] (72.5,52.3) circle (1.3pt);
+  \filldraw[ring] (86.2,52.3) circle (1.3pt);
+  \filldraw[ring] (99.9,52.3) circle (1.3pt);
+  \filldraw[ring] (113.6,52.3) circle (1.3pt);
+  \filldraw[ring] (127.3,52.3) circle (1.3pt);
+  \filldraw[ring] (141,52.3) circle (1.3pt);
+  \filldraw[ring] (154.7,52.3) circle (1.3pt);
+  \filldraw[ring] (168.4,52.3) circle (1.3pt);
+  \filldraw[ring] (182.1,52.3) circle (1.3pt);
+  \filldraw[ring] (195.8,52.3) circle (1.3pt);
+  \filldraw[ring] (209.5,52.3) circle (1.3pt);
+  \filldraw[ring] (223.2,52.3) circle (1.3pt);
+  \filldraw[ring] (236.9,52.3) circle (1.3pt);
+  \filldraw[ring] (17.7,22.1) circle (1.3pt);
+  \filldraw[ring] (31.4,22.1) circle (1.3pt);
+  \filldraw[ring] (45.1,22.1) circle (1.3pt);
+  \filldraw[ring] (58.8,22.1) circle (1.3pt);
+  \filldraw[ring] (31.4,82.5) circle (1.3pt);
+  \filldraw[ring] (45.1,82.5) circle (1.3pt);
+  \filldraw[ring] (58.8,82.5) circle (1.3pt);
+  \filldraw[ring] (86.2,82.5) circle (1.3pt);
+  \filldraw[ring] (99.9,82.5) circle (1.3pt);
+  \filldraw[ring] (113.6,82.5) circle (1.3pt);
+  \filldraw[ring] (127.3,82.5) circle (1.3pt);
+  \filldraw[ring] (141,82.5) circle (1.3pt);
+  \filldraw[ring] (154.7,82.5) circle (1.3pt);
+  \filldraw[ring] (168.4,82.5) circle (1.3pt);
+  \filldraw[ring] (182.1,82.5) circle (1.3pt);
+  \fill (1.5,49.8) rectangle (6.6,54.8);  % the substation
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (4,45.5) {1};
+  \node[word, anchor=east, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (16.2,45.5) {2};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (31.4,45.5) {3};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (45.1,45.5) {4};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (58.8,45.5) {5};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (72.5,45.5) {6};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (86.2,45.5) {7};
+  \node[word, anchor=east, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (98.4,45.5) {8};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (113.6,45.5) {9};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (127.3,45.5) {10};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (141,45.5) {11};
+  \node[word, anchor=east, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (153.2,45.5) {12};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (168.4,45.5) {13};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (182.1,45.5) {14};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (195.8,45.5) {15};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (209.5,45.5) {16};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (223.2,45.5) {17};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (236.9,45.5) {18};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (17.7,15.2) {19};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (31.4,15.2) {20};
+  \node[word, anchor=east, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (43.6,15.2) {21};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (58.8,15.2) {22};
+  \node[word, anchor=east, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (29.9,75.7) {23};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (45.1,75.7) {24};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (58.8,75.7) {25};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (86.2,75.7) {26};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (99.9,75.7) {27};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (113.6,75.7) {28};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (127.3,75.7) {29};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (141,75.7) {30};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (154.7,75.7) {31};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (168.4,75.7) {32};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (182.1,75.7) {33};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (72.5,7.6) {s33};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (154.7,61.7) {s34};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (106.8,27.8) {s35};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (209.5,88.3) {s36};
+  \node[word, font=\fontsize{6.5}{7.8}\selectfont, align=center] at (93.1,106.4) {s37};
+\end{tikzpicture}
+\end{document}
+% A caption you can start from: Single-line diagram of the IEEE 33-bus feeder. The square is the substation; dashed lines are the open tie lines s33 to s37.

@@ -1,0 +1,50 @@
+{
+  "title": "IEEE bus systems: data and solved base cases (9, 14, 30, 33, 39, 69 and 118 buses)",
+  "upload_type": "dataset",
+  "version": "1.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "ThesisReferences"
+    }
+  ],
+  "description": "<p>Bus, generator, line and load data of seven common power system test cases (9, 14, 30, 33, 39, 69 and 118 buses) as CSV, Excel and PSS/E RAW files, each with its solved base case: voltages, angles, flows and losses. With load flow programs for Python and MATLAB and editable single-line diagrams.</p><p>All cases were solved with the programs in this record; the RAW files were also solved with ANDES and PowSyBl. The README lists the original sources and where published versions of the same system differ.</p>",
+  "keywords": [
+    "IEEE bus system",
+    "power flow",
+    "test system",
+    "load flow",
+    "distribution feeder",
+    "MATPOWER",
+    "PSS/E",
+    "IEEE 33 bus",
+    "IEEE 14 bus",
+    "IEEE 39 bus",
+    "New England test system",
+    "IEEE 118 bus"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://thesisreferences.com/blog/ieee-bus-system-list",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "identifier": "10.1109/61.25627",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/61.19265",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/9780470545577",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/TPAS.1979.319407",
+      "relation": "isDerivedFrom"
+    }
+  ]
+}

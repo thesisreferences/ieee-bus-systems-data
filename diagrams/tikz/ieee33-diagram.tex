@@ -1,0 +1,130 @@
+% IEEE 33-bus feeder
+% From https://thesisreferences.com/blog/ieee-33-bus-system-data , drawn from the data there. Free to use and change, in papers and theses too.
+% 7.02 in wide: both columns (figure*) of an IEEE paper. In your paper, keep the two \usepackage lines, the \tikzset and the tikzpicture.
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{newtxtext}   % Times, like the text of an IEEE paper; leave it out to use your own font
+\tikzset{
+  line/.style={line width=0.8pt},
+  bar/.style={line width=3pt},
+  open/.style={line width=0.9pt, dash pattern=on 4pt off 2.6pt},   % open tie lines
+  bus/.style={circle, draw, fill=white, line width=0.8pt, inner sep=0pt, minimum size=10.5pt, font=\fontsize{7.6}{9.1}\selectfont},
+  machine/.style={circle, draw, fill=white, line width=0.9pt, inner sep=0pt, minimum size=12pt, font=\fontsize{8}{9.6}\selectfont},
+  ring/.style={line width=0.9pt},
+  load/.style={line width=0.9pt, -latex},
+  word/.style={inner sep=0pt}}
+\begin{document}
+\begin{tikzpicture}[x=1pt, y=-1pt]
+  \draw[line] (40.1,51.7) -- (67,51.7);  % line 1-2
+  \draw[line] (67,51.7) -- (94,51.7);  % line 2-3
+  \draw[line] (94,51.7) -- (120.9,51.7);  % line 3-4
+  \draw[line] (120.9,51.7) -- (147.9,51.7);  % line 4-5
+  \draw[line] (147.9,51.7) -- (174.9,51.7);  % line 5-6
+  \draw[line] (174.9,51.7) -- (201.8,51.7);  % line 6-7
+  \draw[line] (201.8,51.7) -- (228.8,51.7);  % line 7-8
+  \draw[line] (228.8,51.7) -- (255.8,51.7);  % line 8-9
+  \draw[line] (255.8,51.7) -- (282.7,51.7);  % line 9-10
+  \draw[line] (282.7,51.7) -- (309.7,51.7);  % line 10-11
+  \draw[line] (309.7,51.7) -- (336.6,51.7);  % line 11-12
+  \draw[line] (336.6,51.7) -- (363.6,51.7);  % line 12-13
+  \draw[line] (363.6,51.7) -- (390.6,51.7);  % line 13-14
+  \draw[line] (390.6,51.7) -- (417.5,51.7);  % line 14-15
+  \draw[line] (417.5,51.7) -- (444.5,51.7);  % line 15-16
+  \draw[line] (444.5,51.7) -- (471.5,51.7);  % line 16-17
+  \draw[line] (471.5,51.7) -- (498.4,51.7);  % line 17-18
+  \draw[line] (67,51.7) -- (67,11.2) -- (94,11.2);  % line 2-19
+  \draw[line] (94,11.2) -- (158.7,11.2);  % line 19-20
+  \draw[line] (158.7,11.2) -- (228.8,11.2);  % line 20-21
+  \draw[line] (228.8,11.2) -- (336.6,11.2);  % line 21-22
+  \draw[line] (94,51.7) -- (94,129.9) -- (126.3,129.9);  % line 3-23
+  \draw[line] (126.3,129.9) -- (204.5,129.9);  % line 23-24
+  \draw[line] (204.5,129.9) -- (282.7,129.9);  % line 24-25
+  \draw[line] (174.9,51.7) -- (174.9,90.8) -- (201.8,90.8);  % line 6-26
+  \draw[line] (201.8,90.8) -- (228.8,90.8);  % line 26-27
+  \draw[line] (228.8,90.8) -- (255.8,90.8);  % line 27-28
+  \draw[line] (255.8,90.8) -- (282.7,90.8);  % line 28-29
+  \draw[line] (282.7,90.8) -- (336.6,90.8);  % line 29-30
+  \draw[line] (336.6,90.8) -- (390.6,90.8);  % line 30-31
+  \draw[line] (390.6,90.8) -- (444.5,90.8);  % line 31-32
+  \draw[line] (444.5,90.8) -- (498.4,90.8);  % line 32-33
+  \draw[open] (228.8,11.2) -- (228.8,51.7);  % line 8-21
+  \draw[open] (255.8,51.7) -- (255.8,30.6) -- (417.5,30.6) -- (417.5,51.7);  % line 9-15
+  \draw[open] (336.6,51.7) -- (336.6,11.2);  % line 12-22
+  \draw[open] (498.4,51.7) -- (498.4,90.8);  % line 18-33
+  \draw[open] (282.7,129.9) -- (282.7,90.8);  % line 25-29
+  \draw[ring] (13.1,51.7) circle (4.6pt);
+  \draw[ring] (19.6,51.7) circle (4.6pt);
+  \draw[line] (24.2,51.7) -- (40.1,51.7);
+  \node[word, fill=white, inner sep=1pt, font=\fontsize{8.6}{10.3}\selectfont\bfseries, align=center] at (228.8,31.5) {33};
+  \node[word, fill=white, inner sep=1pt, font=\fontsize{8.6}{10.3}\selectfont\bfseries, align=center] at (296.2,30.6) {34};
+  \node[word, fill=white, inner sep=1pt, font=\fontsize{8.6}{10.3}\selectfont\bfseries, align=center] at (336.6,21.2) {35};
+  \node[word, fill=white, inner sep=1pt, font=\fontsize{8.6}{10.3}\selectfont\bfseries, align=center] at (498.4,71.2) {36};
+  \node[word, fill=white, inner sep=1pt, font=\fontsize{8.6}{10.3}\selectfont\bfseries, align=center] at (282.7,110.3) {37};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (53.5,46.3) {1};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (80.5,46.3) {2};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (107.5,46.3) {3};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (134.4,46.3) {4};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (161.4,46.3) {5};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (188.4,46.3) {6};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (215.3,46.3) {7};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (242.3,46.3) {8};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (269.2,46.3) {9};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (296.2,46.3) {10};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (323.2,46.3) {11};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (350.1,46.3) {12};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (377.1,46.3) {13};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (404,46.3) {14};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (431,46.3) {15};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (458,46.3) {16};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (484.9,46.3) {17};
+  \node[word, anchor=west, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (71.3,31.5) {18};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (126.3,5.8) {19};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (193.7,5.8) {20};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (282.7,5.8) {21};
+  \node[word, anchor=west, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (98.3,90.8) {22};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (165.4,124.5) {23};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (243.6,124.5) {24};
+  \node[word, anchor=west, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (179.2,71.2) {25};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (215.3,85.4) {26};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (242.3,85.4) {27};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (269.2,85.4) {28};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (309.7,85.4) {29};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (363.6,85.4) {30};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (417.5,85.4) {31};
+  \node[word, font=\fontsize{7.2}{8.7}\selectfont, align=center] at (471.5,85.4) {32};
+  \node[bus] (1) at (40.1,51.7) {1};
+  \node[bus] (2) at (67,51.7) {2};
+  \node[bus] (3) at (94,51.7) {3};
+  \node[bus] (4) at (120.9,51.7) {4};
+  \node[bus] (5) at (147.9,51.7) {5};
+  \node[bus] (6) at (174.9,51.7) {6};
+  \node[bus] (7) at (201.8,51.7) {7};
+  \node[bus] (8) at (228.8,51.7) {8};
+  \node[bus] (9) at (255.8,51.7) {9};
+  \node[bus] (10) at (282.7,51.7) {10};
+  \node[bus] (11) at (309.7,51.7) {11};
+  \node[bus] (12) at (336.6,51.7) {12};
+  \node[bus] (13) at (363.6,51.7) {13};
+  \node[bus] (14) at (390.6,51.7) {14};
+  \node[bus] (15) at (417.5,51.7) {15};
+  \node[bus] (16) at (444.5,51.7) {16};
+  \node[bus] (17) at (471.5,51.7) {17};
+  \node[bus] (18) at (498.4,51.7) {18};
+  \node[bus] (19) at (94,11.2) {19};
+  \node[bus] (20) at (158.7,11.2) {20};
+  \node[bus] (21) at (228.8,11.2) {21};
+  \node[bus] (22) at (336.6,11.2) {22};
+  \node[bus] (23) at (126.3,129.9) {23};
+  \node[bus] (24) at (204.5,129.9) {24};
+  \node[bus] (25) at (282.7,129.9) {25};
+  \node[bus] (26) at (201.8,90.8) {26};
+  \node[bus] (27) at (228.8,90.8) {27};
+  \node[bus] (28) at (255.8,90.8) {28};
+  \node[bus] (29) at (282.7,90.8) {29};
+  \node[bus] (30) at (336.6,90.8) {30};
+  \node[bus] (31) at (390.6,90.8) {31};
+  \node[bus] (32) at (444.5,90.8) {32};
+  \node[bus] (33) at (498.4,90.8) {33};
+  \node[word, font=\fontsize{7.7}{9.2}\selectfont, align=center] at (15.8,65.7) {source\\12.66 kV};
+\end{tikzpicture}
+\end{document}
+% A caption you can start from: Single-line diagram of the IEEE 33-bus feeder. The numbers on the lines are the line numbers; dashed lines are the open tie lines 33 to 37.

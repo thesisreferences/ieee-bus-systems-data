@@ -1,0 +1,170 @@
+% IEEE 69-bus feeder
+% From https://thesisreferences.com/blog/ieee-69-bus-system-data , drawn from the data there. Free to use and change, in papers and theses too.
+% 7.06 in wide: both columns (figure*) of an IEEE paper. In your paper, keep the two \usepackage lines, the \tikzset and the tikzpicture.
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{newtxtext}   % Times, like the text of an IEEE paper; leave it out to use your own font
+\tikzset{
+  line/.style={line width=0.8pt},
+  bar/.style={line width=3pt},
+  open/.style={line width=0.9pt, dash pattern=on 4pt off 2.6pt},   % open tie lines
+  bus/.style={circle, draw, fill=white, line width=0.8pt, inner sep=0pt, minimum size=13.9pt, font=\fontsize{6.4}{7.7}\selectfont},
+  machine/.style={circle, draw, fill=white, line width=0.9pt, inner sep=0pt, minimum size=12pt, font=\fontsize{8}{9.6}\selectfont},
+  ring/.style={line width=0.9pt},
+  load/.style={line width=0.9pt, -latex},
+  word/.style={inner sep=0pt}}
+\begin{document}
+\begin{tikzpicture}[x=1pt, y=-1pt]
+  \draw[line] (30,63.1) -- (48,63.1);  % line 1-2
+  \draw[line] (48,63.1) -- (66.1,63.1);  % line 2-3
+  \draw[line] (66.1,63.1) -- (84.1,63.1);  % line 3-4
+  \draw[line] (84.1,63.1) -- (102.2,63.1);  % line 4-5
+  \draw[line] (102.2,63.1) -- (120.2,63.1);  % line 5-6
+  \draw[line] (120.2,63.1) -- (138.3,63.1);  % line 6-7
+  \draw[line] (138.3,63.1) -- (156.4,63.1);  % line 7-8
+  \draw[line] (156.4,63.1) -- (174.4,63.1);  % line 8-9
+  \draw[line] (174.4,63.1) -- (192.5,63.1);  % line 9-10
+  \draw[line] (192.5,63.1) -- (210.5,63.1);  % line 10-11
+  \draw[line] (210.5,63.1) -- (228.6,63.1);  % line 11-12
+  \draw[line] (228.6,63.1) -- (246.6,63.1);  % line 12-13
+  \draw[line] (246.6,63.1) -- (264.7,63.1);  % line 13-14
+  \draw[line] (264.7,63.1) -- (282.8,63.1);  % line 14-15
+  \draw[line] (282.8,63.1) -- (300.8,63.1);  % line 15-16
+  \draw[line] (300.8,63.1) -- (318.9,63.1);  % line 16-17
+  \draw[line] (318.9,63.1) -- (336.9,63.1);  % line 17-18
+  \draw[line] (336.9,63.1) -- (355,63.1);  % line 18-19
+  \draw[line] (355,63.1) -- (373,63.1);  % line 19-20
+  \draw[line] (373,63.1) -- (391.1,63.1);  % line 20-21
+  \draw[line] (391.1,63.1) -- (409.2,63.1);  % line 21-22
+  \draw[line] (409.2,63.1) -- (427.2,63.1);  % line 22-23
+  \draw[line] (427.2,63.1) -- (445.3,63.1);  % line 23-24
+  \draw[line] (445.3,63.1) -- (463.3,63.1);  % line 24-25
+  \draw[line] (463.3,63.1) -- (481.4,63.1);  % line 25-26
+  \draw[line] (481.4,63.1) -- (499.4,63.1);  % line 26-27
+  \draw[line] (63.4,63.1) -- (63.4,8.9) -- (84.1,8.9);  % line 3-28
+  \draw[line] (84.1,8.9) -- (102.2,8.9);  % line 28-29
+  \draw[line] (102.2,8.9) -- (120.2,8.9);  % line 29-30
+  \draw[line] (120.2,8.9) -- (138.3,8.9);  % line 30-31
+  \draw[line] (138.3,8.9) -- (156.4,8.9);  % line 31-32
+  \draw[line] (156.4,8.9) -- (174.4,8.9);  % line 32-33
+  \draw[line] (174.4,8.9) -- (192.5,8.9);  % line 33-34
+  \draw[line] (192.5,8.9) -- (210.5,8.9);  % line 34-35
+  \draw[line] (68.8,63.1) -- (68.8,32.4) -- (84.1,32.4);  % line 3-36
+  \draw[line] (84.1,32.4) -- (102.2,32.4);  % line 36-37
+  \draw[line] (102.2,32.4) -- (120.2,32.4);  % line 37-38
+  \draw[line] (120.2,32.4) -- (138.3,32.4);  % line 38-39
+  \draw[line] (138.3,32.4) -- (156.4,32.4);  % line 39-40
+  \draw[line] (156.4,32.4) -- (174.4,32.4);  % line 40-41
+  \draw[line] (174.4,32.4) -- (192.5,32.4);  % line 41-42
+  \draw[line] (192.5,32.4) -- (210.5,32.4);  % line 42-43
+  \draw[line] (210.5,32.4) -- (234,32.4);  % line 43-44
+  \draw[line] (234,32.4) -- (257.5,32.4);  % line 44-45
+  \draw[line] (257.5,32.4) -- (282.8,32.4);  % line 45-46
+  \draw[line] (84.1,63.1) -- (84.1,87.5) -- (95,87.5);  % line 4-47
+  \draw[line] (95,87.5) -- (111.2,87.5);  % line 47-48
+  \draw[line] (111.2,87.5) -- (127.5,87.5);  % line 48-49
+  \draw[line] (127.5,87.5) -- (143.7,87.5);  % line 49-50
+  \draw[line] (156.4,63.1) -- (162.7,63.1) -- (162.7,83.9);  % line 8-51
+  \draw[line] (162.7,83.9) -- (162.7,103.7);  % line 51-52
+  \draw[line] (174.4,63.1) -- (174.4,125.4) -- (192.5,125.4);  % line 9-53
+  \draw[line] (192.5,125.4) -- (210.5,125.4);  % line 53-54
+  \draw[line] (210.5,125.4) -- (228.6,125.4);  % line 54-55
+  \draw[line] (228.6,125.4) -- (246.6,125.4);  % line 55-56
+  \draw[line] (246.6,125.4) -- (264.7,125.4);  % line 56-57
+  \draw[line] (264.7,125.4) -- (282.8,125.4);  % line 57-58
+  \draw[line] (282.8,125.4) -- (304.4,125.4);  % line 58-59
+  \draw[line] (304.4,125.4) -- (326.1,125.4);  % line 59-60
+  \draw[line] (326.1,125.4) -- (353.2,125.4);  % line 60-61
+  \draw[line] (353.2,125.4) -- (383.9,125.4);  % line 61-62
+  \draw[line] (383.9,125.4) -- (418.2,125.4);  % line 62-63
+  \draw[line] (418.2,125.4) -- (456.1,125.4);  % line 63-64
+  \draw[line] (456.1,125.4) -- (499.4,125.4);  % line 64-65
+  \draw[line] (210.5,63.1) -- (210.5,83.9);  % line 11-66
+  \draw[line] (210.5,83.9) -- (210.5,103.7);  % line 66-67
+  \draw[line] (228.6,63.1) -- (228.6,83.9);  % line 12-68
+  \draw[line] (228.6,83.9) -- (228.6,103.7);  % line 68-69
+  \draw[open] (210.5,63.1) -- (210.5,32.4);  % line 11-43
+  \draw[open] (246.6,63.1) -- (246.6,80.3) -- (391.1,80.3) -- (391.1,63.1);  % line 13-21
+  \draw[open] (282.8,63.1) -- (282.8,32.4);  % line 15-46
+  \draw[open] (143.7,87.5) -- (143.7,143.4) -- (304.4,143.4) -- (304.4,125.4);  % line 50-59
+  \draw[open] (499.4,63.1) -- (499.4,125.4);  % line 27-65
+  \draw[ring] (5.6,63.1) circle (3.6pt);
+  \draw[ring] (10.6,63.1) circle (3.6pt);
+  \draw[line] (14.3,63.1) -- (30,63.1);
+  \node[word, fill=white, inner sep=1pt, font=\fontsize{7.5}{8.9}\selectfont\bfseries, align=center] at (210.5,47.7) {69};
+  \node[word, fill=white, inner sep=1pt, font=\fontsize{7.5}{8.9}\selectfont\bfseries, align=center] at (318.9,80.3) {70};
+  \node[word, fill=white, inner sep=1pt, font=\fontsize{7.5}{8.9}\selectfont\bfseries, align=center] at (282.8,47.7) {71};
+  \node[word, fill=white, inner sep=1pt, font=\fontsize{7.5}{8.9}\selectfont\bfseries, align=center] at (225,143.4) {72};
+  \node[word, fill=white, inner sep=1pt, font=\fontsize{7.5}{8.9}\selectfont\bfseries, align=center] at (499.4,94.7) {73};
+  \node[bus] (1) at (30,63.1) {1};
+  \node[bus] (2) at (48,63.1) {2};
+  \node[bus] (3) at (66.1,63.1) {3};
+  \node[bus] (4) at (84.1,63.1) {4};
+  \node[bus] (5) at (102.2,63.1) {5};
+  \node[bus] (6) at (120.2,63.1) {6};
+  \node[bus] (7) at (138.3,63.1) {7};
+  \node[bus] (8) at (156.4,63.1) {8};
+  \node[bus] (9) at (174.4,63.1) {9};
+  \node[bus] (10) at (192.5,63.1) {10};
+  \node[bus] (11) at (210.5,63.1) {11};
+  \node[bus] (12) at (228.6,63.1) {12};
+  \node[bus] (13) at (246.6,63.1) {13};
+  \node[bus] (14) at (264.7,63.1) {14};
+  \node[bus] (15) at (282.8,63.1) {15};
+  \node[bus] (16) at (300.8,63.1) {16};
+  \node[bus] (17) at (318.9,63.1) {17};
+  \node[bus] (18) at (336.9,63.1) {18};
+  \node[bus] (19) at (355,63.1) {19};
+  \node[bus] (20) at (373,63.1) {20};
+  \node[bus] (21) at (391.1,63.1) {21};
+  \node[bus] (22) at (409.2,63.1) {22};
+  \node[bus] (23) at (427.2,63.1) {23};
+  \node[bus] (24) at (445.3,63.1) {24};
+  \node[bus] (25) at (463.3,63.1) {25};
+  \node[bus] (26) at (481.4,63.1) {26};
+  \node[bus] (27) at (499.4,63.1) {27};
+  \node[bus] (36) at (84.1,32.4) {36};
+  \node[bus] (37) at (102.2,32.4) {37};
+  \node[bus] (38) at (120.2,32.4) {38};
+  \node[bus] (39) at (138.3,32.4) {39};
+  \node[bus] (40) at (156.4,32.4) {40};
+  \node[bus] (41) at (174.4,32.4) {41};
+  \node[bus] (42) at (192.5,32.4) {42};
+  \node[bus] (43) at (210.5,32.4) {43};
+  \node[bus] (44) at (234,32.4) {44};
+  \node[bus] (45) at (257.5,32.4) {45};
+  \node[bus] (46) at (282.8,32.4) {46};
+  \node[bus] (28) at (84.1,8.9) {28};
+  \node[bus] (29) at (102.2,8.9) {29};
+  \node[bus] (30) at (120.2,8.9) {30};
+  \node[bus] (31) at (138.3,8.9) {31};
+  \node[bus] (32) at (156.4,8.9) {32};
+  \node[bus] (33) at (174.4,8.9) {33};
+  \node[bus] (34) at (192.5,8.9) {34};
+  \node[bus] (35) at (210.5,8.9) {35};
+  \node[bus] (47) at (95,87.5) {47};
+  \node[bus] (48) at (111.2,87.5) {48};
+  \node[bus] (49) at (127.5,87.5) {49};
+  \node[bus] (50) at (143.7,87.5) {50};
+  \node[bus] (51) at (162.7,83.9) {51};
+  \node[bus] (52) at (162.7,103.7) {52};
+  \node[bus] (66) at (210.5,83.9) {66};
+  \node[bus] (67) at (210.5,103.7) {67};
+  \node[bus] (68) at (228.6,83.9) {68};
+  \node[bus] (69) at (228.6,103.7) {69};
+  \node[bus] (53) at (192.5,125.4) {53};
+  \node[bus] (54) at (210.5,125.4) {54};
+  \node[bus] (55) at (228.6,125.4) {55};
+  \node[bus] (56) at (246.6,125.4) {56};
+  \node[bus] (57) at (264.7,125.4) {57};
+  \node[bus] (58) at (282.8,125.4) {58};
+  \node[bus] (59) at (304.4,125.4) {59};
+  \node[bus] (60) at (326.1,125.4) {60};
+  \node[bus] (61) at (353.2,125.4) {61};
+  \node[bus] (62) at (383.9,125.4) {62};
+  \node[bus] (63) at (418.2,125.4) {63};
+  \node[bus] (64) at (456.1,125.4) {64};
+  \node[bus] (65) at (499.4,125.4) {65};
+  \node[word, anchor=west, font=\fontsize{6.8}{8.1}\selectfont, align=center] at (8.3,74.3) {12.66 kV};
+\end{tikzpicture}
+\end{document}
+% A caption you can start from: Single-line diagram of the IEEE 69-bus feeder. Dashed lines are the open tie lines 69 to 73.

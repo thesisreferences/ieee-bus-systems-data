@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="7.020in" height="4.791in" viewBox="0 0 505.45 344.96" font-family="'Times New Roman', Times, serif">
+<title>IEEE 39-bus system (New England)</title>
+<desc>Single-line diagram of the IEEE 39-bus (New England) system with its 19 loads of 6,097.1 MW. G: generator, arrows: loads, two rings: transformers with their taps. (MATPOWER&#x27;s version has two more loads, at buses 1 and 9.) Drawn from the data at https://thesisreferences.com/blog/ieee-39-bus-system-data . Free to use and change.</desc>
+<polyline id="line-1-2" points="56.50,107.05 56.50,83.26 92.18,83.26 92.18,63.44" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-1-39" points="44.60,107.05 44.60,154.64" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-2-3" points="119.94,63.44 119.94,107.05" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-2-25" points="155.63,63.44 175.45,63.44" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-3-4" points="119.94,107.05 119.94,154.64" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-3-18" points="155.63,107.05 175.45,107.05" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-4-5" points="112.01,154.64 112.01,202.22" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-4-14" points="155.63,154.64 175.45,154.64" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-5-6" points="131.84,202.22 147.70,202.22" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-5-8" points="78.31,202.22 78.31,253.77" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-6-7" points="153.64,202.22 153.64,227.99 127.87,227.99 127.87,253.77" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-6-11" points="195.28,202.22 211.14,202.22" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-7-8" points="84.25,253.77 104.08,253.77" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-8-9" points="40.64,202.22 40.64,253.77" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-9-39" points="32.71,154.64 32.71,202.22" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-10-11" points="215.11,202.22 215.11,277.56" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-10-13" points="275.58,202.22 275.58,277.56" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-13-14" points="203.21,154.64 203.21,178.43 264.67,178.43 264.67,202.22" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-14-15" points="219.07,154.64 232.95,154.64" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-15-16" points="262.69,154.64 274.58,154.64" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-16-17" points="280.53,154.64 280.53,107.05" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-16-19" points="308.29,154.64 308.29,210.15" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-16-21" points="369.75,154.64 369.75,210.15" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-16-24" points="377.68,154.64 413.37,154.64" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-17-18" points="211.14,107.05 230.97,107.05" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-17-27" points="286.48,107.05 306.31,107.05" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-21-22" points="385.61,210.15 385.61,261.70" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-22-23" points="417.33,261.70 437.16,261.70" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-23-24" points="447.07,261.70 447.07,154.64" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-25-26" points="250.79,63.44 274.58,63.44" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-26-27" points="326.13,63.44 326.13,107.05" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-26-28" points="373.71,63.44 393.54,63.44" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-26-29" points="357.85,63.44 357.85,41.63 460.95,41.63 460.95,63.44" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-28-29" points="425.26,63.44 445.09,63.44" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-2-30" points="115.98,63.44 115.98,19.82" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-6-31" points="177.44,202.22 177.44,253.77" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-10-32" points="244.84,277.56 244.84,321.18" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-11-12" points="231.96,237.91 231.96,202.22" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-12-13" points="261.70,237.91 261.70,202.22" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-19-20" points="310.27,210.15 310.27,261.70" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-19-33" points="340.01,210.15 340.01,261.70" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-20-34" points="310.27,261.70 310.27,317.21" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-22-35" points="395.52,261.70 395.52,317.21" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-23-36" points="456.98,261.70 456.98,317.21" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-25-37" points="211.14,63.44 211.14,19.82" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-29-38" points="476.81,63.44 476.81,19.82" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="106.06,19.82 106.06,7.92" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="201.23,19.82 201.23,7.92" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="468.88,19.82 468.88,7.92" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="22.79,154.64 7.92,154.64" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="169.51,253.77 169.51,270.62" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="244.84,321.18 244.84,337.04" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="347.94,261.70 347.94,278.55" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="310.27,317.21 310.27,333.07" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="395.52,317.21 395.52,333.07" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="456.98,317.21 456.98,333.07" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<circle cx="115.98" cy="44.20" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="115.98" cy="39.05" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="177.44" cy="230.57" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="177.44" cy="225.42" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="244.84" cy="302.94" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="244.84" cy="297.78" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="231.96" cy="222.64" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="231.96" cy="217.48" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="261.70" cy="222.64" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="261.70" cy="217.48" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="310.27" cy="238.50" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="310.27" cy="233.35" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="340.01" cy="238.50" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="340.01" cy="233.35" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="310.27" cy="292.03" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="310.27" cy="286.88" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="395.52" cy="292.03" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="395.52" cy="286.88" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="456.98" cy="292.03" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="456.98" cy="286.88" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="211.14" cy="44.20" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="211.14" cy="39.05" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="476.81" cy="44.20" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="476.81" cy="39.05" r="3.97" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<g id="load-at-bus-3"><line x1="143.73" y1="107.05" x2="143.73" y2="115.35" stroke="#000000" stroke-width="1.00"/><polygon points="143.73,119.35 141.33,113.35 146.13,113.35"/></g>
+<g id="load-at-bus-4"><line x1="143.73" y1="154.64" x2="143.73" y2="162.93" stroke="#000000" stroke-width="1.00"/><polygon points="143.73,166.93 141.33,160.93 146.13,160.93"/></g>
+<g id="load-at-bus-7"><line x1="112.01" y1="253.77" x2="112.01" y2="262.06" stroke="#000000" stroke-width="1.00"/><polygon points="112.01,266.06 109.61,260.06 114.41,260.06"/></g>
+<g id="load-at-bus-8"><line x1="56.50" y1="253.77" x2="56.50" y2="262.06" stroke="#000000" stroke-width="1.00"/><polygon points="56.50,266.06 54.10,260.06 58.90,260.06"/></g>
+<g id="load-at-bus-12"><line x1="246.83" y1="237.91" x2="246.83" y2="246.20" stroke="#000000" stroke-width="1.00"/><polygon points="246.83,250.20 244.43,244.20 249.23,244.20"/></g>
+<g id="load-at-bus-15"><line x1="247.82" y1="154.64" x2="247.82" y2="162.93" stroke="#000000" stroke-width="1.00"/><polygon points="247.82,166.93 245.42,160.93 250.22,160.93"/></g>
+<g id="load-at-bus-16"><line x1="343.98" y1="154.64" x2="343.98" y2="162.93" stroke="#000000" stroke-width="1.00"/><polygon points="343.98,166.93 341.58,160.93 346.38,160.93"/></g>
+<g id="load-at-bus-18"><line x1="193.30" y1="107.05" x2="193.30" y2="115.35" stroke="#000000" stroke-width="1.00"/><polygon points="193.30,119.35 190.90,113.35 195.70,113.35"/></g>
+<g id="load-at-bus-20"><line x1="301.35" y1="261.70" x2="301.35" y2="269.99" stroke="#000000" stroke-width="1.00"/><polygon points="301.35,273.99 298.95,267.99 303.75,267.99"/></g>
+<g id="load-at-bus-21"><line x1="374.71" y1="210.15" x2="374.71" y2="218.44" stroke="#000000" stroke-width="1.00"/><polygon points="374.71,222.44 372.31,216.44 377.11,216.44"/></g>
+<g id="load-at-bus-23"><line x1="470.86" y1="261.70" x2="470.86" y2="269.99" stroke="#000000" stroke-width="1.00"/><polygon points="470.86,273.99 468.46,267.99 473.26,267.99"/></g>
+<g id="load-at-bus-24"><line x1="431.21" y1="154.64" x2="431.21" y2="162.93" stroke="#000000" stroke-width="1.00"/><polygon points="431.21,166.93 428.81,160.93 433.61,160.93"/></g>
+<g id="load-at-bus-25"><line x1="234.93" y1="63.44" x2="234.93" y2="71.73" stroke="#000000" stroke-width="1.00"/><polygon points="234.93,75.73 232.53,69.73 237.33,69.73"/></g>
+<g id="load-at-bus-26"><line x1="300.36" y1="63.44" x2="300.36" y2="71.73" stroke="#000000" stroke-width="1.00"/><polygon points="300.36,75.73 297.96,69.73 302.76,69.73"/></g>
+<g id="load-at-bus-27"><line x1="334.06" y1="107.05" x2="334.06" y2="115.35" stroke="#000000" stroke-width="1.00"/><polygon points="334.06,119.35 331.66,113.35 336.46,113.35"/></g>
+<g id="load-at-bus-28"><line x1="409.40" y1="63.44" x2="409.40" y2="71.73" stroke="#000000" stroke-width="1.00"/><polygon points="409.40,75.73 407.00,69.73 411.80,69.73"/></g>
+<g id="load-at-bus-29"><line x1="484.74" y1="63.44" x2="484.74" y2="71.73" stroke="#000000" stroke-width="1.00"/><polygon points="484.74,75.73 482.34,69.73 487.14,69.73"/></g>
+<g id="load-at-bus-31"><line x1="186.36" y1="253.77" x2="186.36" y2="262.06" stroke="#000000" stroke-width="1.00"/><polygon points="186.36,266.06 183.96,260.06 188.76,260.06"/></g>
+<g id="load-at-bus-39"><line x1="56.50" y1="154.64" x2="56.50" y2="162.93" stroke="#000000" stroke-width="1.00"/><polygon points="56.50,166.93 54.10,160.93 58.90,160.93"/></g>
+<circle cx="115.98" cy="44.20" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="115.98" cy="39.05" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="177.44" cy="230.57" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="177.44" cy="225.42" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="244.84" cy="302.94" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="244.84" cy="297.78" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="231.96" cy="222.64" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="231.96" cy="217.48" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="261.70" cy="222.64" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="261.70" cy="217.48" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="310.27" cy="238.50" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="310.27" cy="233.35" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="340.01" cy="238.50" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="340.01" cy="233.35" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="310.27" cy="292.03" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="310.27" cy="286.88" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="395.52" cy="292.03" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="395.52" cy="286.88" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="456.98" cy="292.03" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="456.98" cy="286.88" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="211.14" cy="44.20" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="211.14" cy="39.05" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="476.81" cy="44.20" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="476.81" cy="39.05" r="3.97" fill="none" stroke="#000000" stroke-width="0.95"/>
+<polyline id="bus-30" points="100.11,19.82 131.84,19.82" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-2" points="84.25,63.44 155.63,63.44" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-37" points="195.28,19.82 227.00,19.82" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-25" points="175.45,63.44 250.79,63.44" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-26" points="274.58,63.44 373.71,63.44" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-28" points="393.54,63.44 425.26,63.44" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-29" points="445.09,63.44 492.67,63.44" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-38" points="462.93,19.82 490.69,19.82" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-1" points="26.76,107.05 66.41,107.05" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-3" points="96.15,107.05 155.63,107.05" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-18" points="175.45,107.05 211.14,107.05" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-17" points="230.97,107.05 286.48,107.05" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-27" points="306.31,107.05 341.99,107.05" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-39" points="22.79,154.64 66.41,154.64" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-4" points="96.15,154.64 155.63,154.64" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-14" points="175.45,154.64 219.07,154.64" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-15" points="232.95,154.64 262.69,154.64" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-16" points="274.58,154.64 377.68,154.64" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-24" points="413.37,154.64 456.98,154.64" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-9" points="22.79,202.22 54.51,202.22" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-5" points="72.36,202.22 131.84,202.22" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-6" points="147.70,202.22 195.28,202.22" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-11" points="211.14,202.22 236.91,202.22" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-13" points="250.79,202.22 281.52,202.22" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-12" points="227.00,237.91 266.65,237.91" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-8" points="26.76,253.77 84.25,253.77" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-7" points="104.08,253.77 135.80,253.77" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-31" points="161.58,253.77 193.30,253.77" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-10" points="207.18,277.56 282.51,277.56" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-32" points="228.98,321.18 260.71,321.18" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-19" points="300.36,210.15 345.96,210.15" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-21" points="363.80,210.15 397.51,210.15" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-20" points="296.39,261.70 324.15,261.70" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-33" points="334.06,261.70 361.82,261.70" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-22" points="377.68,261.70 417.33,261.70" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-23" points="437.16,261.70 478.79,261.70" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-34" points="296.39,317.21 324.15,317.21" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-35" points="381.65,317.21 409.40,317.21" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<polyline id="bus-36" points="443.11,317.21 470.86,317.21" fill="none" stroke="#000000" stroke-width="3.06" stroke-linejoin="round"/>
+<g><text x="107.65" y="44.39" font-size="8.36" text-anchor="end" font-weight="bold" fill="#000000">1.025</text></g>
+<g><text x="185.76" y="230.75" font-size="8.36" text-anchor="start" font-weight="bold" fill="#000000">1.07</text></g>
+<g><text x="253.17" y="303.12" font-size="8.36" text-anchor="start" font-weight="bold" fill="#000000">1.07</text></g>
+<g><text x="238.10" y="220.84" font-size="8.36" text-anchor="start" font-weight="bold" fill="#000000">1.006</text></g>
+<g><text x="301.94" y="238.68" font-size="8.36" text-anchor="end" font-weight="bold" fill="#000000">1.06</text></g>
+<g><text x="348.34" y="238.68" font-size="8.36" text-anchor="start" font-weight="bold" fill="#000000">1.07</text></g>
+<g><text x="318.60" y="292.21" font-size="8.36" text-anchor="start" font-weight="bold" fill="#000000">1.009</text></g>
+<g><text x="403.85" y="292.21" font-size="8.36" text-anchor="start" font-weight="bold" fill="#000000">1.025</text></g>
+<g><text x="219.47" y="44.39" font-size="8.36" text-anchor="start" font-weight="bold" fill="#000000">1.025</text></g>
+<g><text x="485.14" y="44.39" font-size="8.36" text-anchor="start" font-weight="bold" fill="#000000">1.025</text></g>
+<g id="generator"><circle cx="106.06" cy="7.92" r="5.95" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="106.06" y="11.06" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-2"><circle cx="201.23" cy="7.92" r="5.95" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="201.23" y="11.06" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-3"><circle cx="468.88" cy="7.92" r="5.95" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="468.88" y="11.06" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-4"><circle cx="7.92" cy="154.64" r="5.95" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="7.92" y="157.77" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-5"><circle cx="169.51" cy="270.62" r="5.95" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="169.51" y="273.75" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-6"><circle cx="244.84" cy="337.04" r="5.95" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="244.84" y="340.17" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-7"><circle cx="347.94" cy="278.55" r="5.95" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="347.94" y="281.68" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-8"><circle cx="310.27" cy="333.07" r="5.95" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="310.27" y="336.20" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-9"><circle cx="395.52" cy="333.07" r="5.95" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="395.52" y="336.20" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-10"><circle cx="456.98" cy="333.07" r="5.95" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="456.98" y="336.20" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="number-of-bus-30"><text x="138.78" y="23.17" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">30</text></g>
+<g id="number-of-bus-2"><text x="90.20" y="58.86" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">2</text></g>
+<g id="number-of-bus-37"><text x="233.94" y="23.17" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">37</text></g>
+<g id="number-of-bus-25"><text x="182.39" y="58.86" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">25</text></g>
+<g id="number-of-bus-26"><text x="282.51" y="58.86" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">26</text></g>
+<g id="number-of-bus-28"><text x="409.40" y="58.86" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">28</text></g>
+<g id="number-of-bus-29"><text x="452.03" y="58.86" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">29</text></g>
+<g id="number-of-bus-38"><text x="497.63" y="23.17" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">38</text></g>
+<g id="number-of-bus-1"><text x="19.82" y="110.41" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">1</text></g>
+<g id="number-of-bus-3"><text x="103.09" y="102.48" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">3</text></g>
+<g id="number-of-bus-18"><text x="193.30" y="102.48" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">18</text></g>
+<g id="number-of-bus-17"><text x="244.84" y="102.48" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">17</text></g>
+<g id="number-of-bus-27"><text x="313.25" y="102.48" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">27</text></g>
+<g id="number-of-bus-39"><text x="58.48" y="150.06" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">39</text></g>
+<g id="number-of-bus-4"><text x="103.09" y="150.06" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">4</text></g>
+<g id="number-of-bus-14"><text x="197.26" y="150.06" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">14</text></g>
+<g id="number-of-bus-15"><text x="247.82" y="150.06" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">15</text></g>
+<g id="number-of-bus-16"><text x="314.24" y="150.06" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">16</text></g>
+<g id="number-of-bus-24"><text x="463.92" y="157.99" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">24</text></g>
+<g id="number-of-bus-9"><text x="15.85" y="205.57" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">9</text></g>
+<g id="number-of-bus-5"><text x="79.30" y="197.64" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">5</text></g>
+<g id="number-of-bus-6"><text x="171.49" y="197.64" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">6</text></g>
+<g id="number-of-bus-11"><text x="222.04" y="197.64" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">11</text></g>
+<g id="number-of-bus-13"><text x="288.46" y="205.57" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">13</text></g>
+<g id="number-of-bus-12"><text x="246.83" y="233.33" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">12</text></g>
+<g id="number-of-bus-8"><text x="19.82" y="257.12" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">8</text></g>
+<g id="number-of-bus-7"><text x="114.98" y="249.19" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">7</text></g>
+<g id="number-of-bus-31"><text x="200.24" y="257.12" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">31</text></g>
+<g id="number-of-bus-10"><text x="289.45" y="280.91" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">10</text></g>
+<g id="number-of-bus-32"><text x="267.64" y="324.53" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">32</text></g>
+<g id="number-of-bus-19"><text x="352.90" y="213.51" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">19</text></g>
+<g id="number-of-bus-21"><text x="404.45" y="213.51" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">21</text></g>
+<g id="number-of-bus-20"><text x="289.45" y="265.05" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">20</text></g>
+<g id="number-of-bus-33"><text x="367.77" y="265.05" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">33</text></g>
+<g id="number-of-bus-22"><text x="400.48" y="257.12" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">22</text></g>
+<g id="number-of-bus-23"><text x="485.73" y="265.05" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">23</text></g>
+<g id="number-of-bus-34"><text x="331.09" y="320.57" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">34</text></g>
+<g id="number-of-bus-35"><text x="416.34" y="320.57" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">35</text></g>
+<g id="number-of-bus-36"><text x="477.80" y="320.57" font-size="10.17" text-anchor="middle" font-weight="bold" fill="#000000">36</text></g>
+</svg>

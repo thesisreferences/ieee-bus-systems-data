@@ -1,0 +1,10 @@
+bus,base_kv,type,load_mw,load_mvar,shunt_mvar_at_1pu
+1,16.5,slack,0,0,0
+2,18,generator,0,0,0
+3,13.8,generator,0,0,0
+4,230,load,0,0,0
+5,230,load,125,50,0
+6,230,load,90,30,0
+7,230,load,0,0,0
+8,230,load,100,35,0
+9,230,load,0,0,0

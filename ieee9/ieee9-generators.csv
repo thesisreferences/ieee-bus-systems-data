@@ -1,0 +1,4 @@
+bus,output_mw,voltage_setpoint_pu,qmin_mvar,qmax_mvar
+1,71.6,1.04,-300,300
+2,163,1.025,-300,300
+3,85,1.025,-300,300

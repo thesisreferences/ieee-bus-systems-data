@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="6.736in" height="3.399in" viewBox="0 0 485.00 244.70" font-family="'Times New Roman', Times, serif">
+<title>WSCC 9-bus system</title>
+<desc>Single-line diagram of the WSCC 9-bus system with its three generators, transformers and loads. Drawn from the data at https://thesisreferences.com/blog/ieee-9-bus-system-data . Free to use and change.</desc>
+<polyline points="24.77,40.16 55.15,40.16" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-2-7" points="55.15,40.16 136.18,40.16" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-7-8" points="136.18,31.48 243.24,31.48" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-8-9" points="243.24,31.48 350.31,31.48" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-3-9" points="350.31,40.16 431.34,40.16" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="431.34,40.16 461.72,40.16" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-5-7" points="136.18,53.18 162.22,53.18 162.22,111.06" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-6-9" points="350.31,53.18 324.27,53.18 324.27,111.06" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-4-5" points="173.79,111.06 173.79,138.55 217.20,138.55 217.20,163.15" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-4-6" points="312.70,111.06 312.70,138.55 269.29,138.55 269.29,163.15" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline id="line-1-4" points="243.24,163.15 243.24,209.45" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="26.21,40.16 16.08,40.16" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="460.28,40.16 470.41,40.16" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<polyline points="243.24,209.45 243.24,234.04" fill="none" stroke="#000000" stroke-width="0.93" stroke-linejoin="round"/>
+<g id="number-of-bus-2"><text x="55.15" y="12.53" font-size="11.86" text-anchor="middle" font-weight="bold" fill="#000000">2</text></g>
+<g id="number-of-bus-7"><text x="136.18" y="12.53" font-size="11.86" text-anchor="middle" font-weight="bold" fill="#000000">7</text></g>
+<g id="number-of-bus-8"><text x="243.24" y="12.53" font-size="11.86" text-anchor="middle" font-weight="bold" fill="#000000">8</text></g>
+<g id="number-of-bus-9"><text x="350.31" y="12.53" font-size="11.86" text-anchor="middle" font-weight="bold" fill="#000000">9</text></g>
+<g id="number-of-bus-3"><text x="431.34" y="12.53" font-size="11.86" text-anchor="middle" font-weight="bold" fill="#000000">3</text></g>
+<g id="number-of-bus-5"><text x="118.23" y="111.21" font-size="11.86" text-anchor="end" font-weight="bold" fill="#000000">5</text></g>
+<g id="number-of-bus-6"><text x="368.26" y="111.21" font-size="11.86" text-anchor="start" font-weight="bold" fill="#000000">6</text></g>
+<g id="number-of-bus-4"><text x="293.02" y="163.30" font-size="11.86" text-anchor="start" font-weight="bold" fill="#000000">4</text></g>
+<g id="number-of-bus-1"><text x="275.66" y="209.60" font-size="11.86" text-anchor="start" font-weight="bold" fill="#000000">1</text></g>
+<circle cx="91.90" cy="40.16" r="5.79" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="99.42" cy="40.16" r="5.79" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="387.07" cy="40.16" r="5.79" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="394.59" cy="40.16" r="5.79" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="243.24" cy="190.06" r="5.79" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<circle cx="243.24" cy="182.53" r="5.79" fill="#ffffff" stroke="#000000" stroke-width="0.95"/>
+<g id="load-at-bus-5"><line x1="137.62" y1="111.06" x2="137.62" y2="130.21" stroke="#000000" stroke-width="1.00"/><polygon points="137.62,134.21 135.22,128.21 140.02,128.21"/></g>
+<g><text x="137.62" y="145.72" font-size="8.59" text-anchor="middle" fill="#4d4d4d">125 MW</text></g>
+<g id="load-at-bus-6"><line x1="350.31" y1="111.06" x2="350.31" y2="130.21" stroke="#000000" stroke-width="1.00"/><polygon points="350.31,134.21 347.91,128.21 352.71,128.21"/></g>
+<g><text x="350.31" y="145.72" font-size="8.59" text-anchor="middle" fill="#4d4d4d">90 MW</text></g>
+<g id="load-at-bus-8"><line x1="243.24" y1="61.86" x2="243.24" y2="81.01" stroke="#000000" stroke-width="1.00"/><polygon points="243.24,85.01 240.84,79.01 245.64,79.01"/></g>
+<g><text x="243.24" y="96.53" font-size="8.59" text-anchor="middle" fill="#4d4d4d">100 MW</text></g>
+<g><text x="16.08" y="58.77" font-size="8.14" text-anchor="middle" fill="#4d4d4d">163 MW</text><text x="16.08" y="68.54" font-size="8.14" text-anchor="middle" fill="#4d4d4d">18 kV</text></g>
+<g><text x="470.41" y="58.77" font-size="8.14" text-anchor="middle" fill="#4d4d4d">85 MW</text><text x="470.41" y="68.54" font-size="8.14" text-anchor="middle" fill="#4d4d4d">13.8 kV</text></g>
+<g><text x="228.78" y="236.73" font-size="8.14" text-anchor="end" fill="#4d4d4d">16.5 kV</text></g>
+<circle cx="91.90" cy="40.16" r="5.79" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="99.42" cy="40.16" r="5.79" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="387.07" cy="40.16" r="5.79" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="394.59" cy="40.16" r="5.79" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="243.24" cy="190.06" r="5.79" fill="none" stroke="#000000" stroke-width="0.95"/>
+<circle cx="243.24" cy="182.53" r="5.79" fill="none" stroke="#000000" stroke-width="0.95"/>
+<polyline id="bus-2" points="55.15,61.86 55.15,18.46" fill="none" stroke="#000000" stroke-width="3.24" stroke-linejoin="round"/>
+<polyline id="bus-7" points="136.18,61.86 136.18,18.46" fill="none" stroke="#000000" stroke-width="3.24" stroke-linejoin="round"/>
+<polyline id="bus-8" points="243.24,61.86 243.24,18.46" fill="none" stroke="#000000" stroke-width="3.24" stroke-linejoin="round"/>
+<polyline id="bus-9" points="350.31,61.86 350.31,18.46" fill="none" stroke="#000000" stroke-width="3.24" stroke-linejoin="round"/>
+<polyline id="bus-3" points="431.34,61.86 431.34,18.46" fill="none" stroke="#000000" stroke-width="3.24" stroke-linejoin="round"/>
+<polyline id="bus-5" points="124.60,111.06 188.26,111.06" fill="none" stroke="#000000" stroke-width="3.24" stroke-linejoin="round"/>
+<polyline id="bus-6" points="298.23,111.06 361.89,111.06" fill="none" stroke="#000000" stroke-width="3.24" stroke-linejoin="round"/>
+<polyline id="bus-4" points="199.84,163.15 286.65,163.15" fill="none" stroke="#000000" stroke-width="3.24" stroke-linejoin="round"/>
+<polyline id="bus-1" points="217.20,209.45 269.29,209.45" fill="none" stroke="#000000" stroke-width="3.24" stroke-linejoin="round"/>
+<g id="generator"><circle cx="16.08" cy="40.16" r="8.68" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="16.08" y="43.29" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-2"><circle cx="470.41" cy="40.16" r="8.68" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="470.41" y="43.29" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+<g id="generator-3"><circle cx="243.24" cy="234.04" r="8.68" fill="#ffffff" stroke="#000000" stroke-width="0.95"/><text x="243.24" y="237.18" font-size="9.49" text-anchor="middle" font-weight="bold" fill="#000000">G</text></g>
+</svg>

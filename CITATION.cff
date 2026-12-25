@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If this collection helped, please cite it, and the original source of the system you used (see README)."
+type: dataset
+title: "IEEE bus systems: data and solved base cases (9, 14, 30, 33, 39, 69 and 118 buses)"
+authors:
+  - name: "ThesisReferences"
+    website: "https://thesisreferences.com"
+version: "1.0"
+date-released: 2026-12-23
+license: CC-BY-4.0
+url: "https://thesisreferences.com/blog/ieee-bus-system-list"
+keywords:
+  - "IEEE bus system"
+  - "power flow"
+  - "test system"
+  - "load flow"
+  - "distribution feeder"
+  - "MATPOWER"
+  - "PSS/E"
+  - "IEEE 33 bus"
+  - "IEEE 14 bus"
+  - "IEEE 39 bus"
+  - "New England test system"
+  - "IEEE 118 bus"
