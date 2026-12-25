@@ -82,5 +82,6 @@ Found a mistake? Please open an issue. We'd rather hear it from you than from a 
 - [Which IEEE bus system to use](https://thesisreferences.com/blog/ieee-bus-system-list): the full list, from 4 to 300 buses
 - [Newton-Raphson load flow in MATLAB](https://thesisreferences.com/blog/newton-raphson-load-flow-matlab-code): the program explained step by step
 - [Gauss-Seidel, Newton-Raphson and fast decoupled compared](https://thesisreferences.com/blog/gauss-seidel-newton-raphson-fast-decoupled-comparison)
+- [ieee-33-bus-system](https://github.com/thesisreferences/ieee-33-bus-system): more on the 33-bus feeder, with all 50,751 switch settings solved
 - [24-hour load data for the 33-bus feeder](https://thesisreferences.com/blog/ieee-33-bus-24-hour-load-data)
 - [IEEE citation generator](https://thesisreferences.com/ieee-citation-generator) and [reference checker](https://thesisreferences.com/reference-checker), both free
